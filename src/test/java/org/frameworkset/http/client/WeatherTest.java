@@ -42,7 +42,7 @@ public class WeatherTest {
 //        HttpRequestUtil.startHttpPools("application-ai.properties");
         Map<String,Object> configs = new HashMap<String,Object>();
 //如果指定hosts那么就会采用配置的地址作为初始化地址清单
-        configs.put("http.hosts","10.13.13.61:4397");
+        configs.put("http.hosts","100.130.60.61:4397");
         configs.put("http.maxTotal",100);
         configs.put("http.defaultMaxPerRoute",100);
         configs.put("http.httpRequestInterceptors","org.frameworkset.http.client.AuthHttpRequestInterceptor");
